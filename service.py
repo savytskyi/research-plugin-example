@@ -23,6 +23,10 @@ class Service:
             self.db.execute(
                 "CREATE TABLE IF NOT EXISTS samples (scheduled INTEGER PRIMARY KEY, value REAL NOT NULL)"
             )
+            self.db.execute(
+                "CREATE TABLE IF NOT EXISTS sample_metadata (name TEXT PRIMARY KEY, value TEXT NOT NULL)"
+            )
+            self.db.execute("INSERT OR REPLACE INTO sample_metadata VALUES ('source', 'synthetic')")
         return {"apiVersion": 1}
 
     def health(self, _params):

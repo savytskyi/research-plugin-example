@@ -37,7 +37,7 @@ export function activate({ apiVersion, React, Chart, LoadingState, ErrorState, N
     else if (data) content = datasets.length ? h(Chart, { config, datasets }) : h(NoData, { label: 'Waiting for the first scheduled observation.' })
     return h('section', { className: 'space-y-4' },
       h('h1', { className: 'text-2xl font-bold' }, 'Synthetic Research'),
-      h('p', { className: 'text-sm text-muted' }, 'Synthetic observations recorded once a minute.'),
+      h('p', { className: 'text-sm text-muted' }, 'Synthetic observations recorded once a minute. No external market data is used.'),
       content)
   }
 
