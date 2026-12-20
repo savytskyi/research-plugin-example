@@ -1,6 +1,6 @@
 # Synthetic Research
 
-This private reference plugin records a synthetic index every minute in its own SQLite database. It places a full page in Physical Markets and an embedded page in Shipping & chokepoints. The latter and Market Pulse also have summary panels. The chart uses the host renderer, controls and active theme. A new sample changes the navigation update revision.
+This reference plugin records a synthetic index every minute in its own SQLite database. It places a full page in Physical Markets and an embedded page in Shipping & chokepoints. The latter and Market Pulse also have summary panels. The chart uses the host renderer, controls and active theme. A new sample changes the navigation update revision.
 
 ## Install and develop
 
