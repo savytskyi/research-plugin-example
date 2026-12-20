@@ -1,0 +1,24 @@
+{
+  "id": "com.savytskyi.example",
+  "name": "Synthetic Research",
+  "description": "A scheduled series of synthetic observations.",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "backend": { "runtime": "python3", "entry": "service.py" },
+  "frontend": "frontend.mjs",
+  "pages": [
+    { "id": "series", "label": "Synthetic Research", "area": "physical", "section": "physical" },
+    { "id": "shipping-sample", "label": "Synthetic Shipping Sample", "area": "physical", "section": "physical", "subject": "shipping" }
+  ],
+  "panels": [
+    { "id": "pulse", "slot": "dashboard.market-pulse" },
+    { "id": "shipping", "slot": "subject.physical.shipping" }
+  ],
+  "capabilities": [],
+  "settings": [
+    { "id": "amplitude", "label": "Synthetic amplitude", "default": "10" }
+  ],
+  "jobs": [{ "id": "collect", "intervalSeconds": 60 }],
+  "dataVersion": 1,
+  "readsDataVersions": [1, 2]
+}
